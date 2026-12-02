@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Muhammad Arsalan Shaikh 👋
 
-<!--
-**arsalanmuhammad333-gmail/arsalanmuhammad333-gmail** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Karachi, Pakistan
+🎓 B.Com graduate, currently studying Aptech ACCP
+💻 Learning HTML, CSS, JavaScript and Bootstrap
+📊 Skills: MS Word, MS Excel, InPage
 
-Here are some ideas to get you started:
+## What I'm working on
+- Building small frontend projects while I learn
+- Improving my web development skills every day
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/muhammad-arsalan-shaikh
