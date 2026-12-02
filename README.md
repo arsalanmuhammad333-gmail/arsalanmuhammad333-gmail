@@ -1,4 +1,4 @@
-# Hi, I'm Muhammad Arsalan Shaikh 👋
+# Hi, I'm Muhammad Arsalan 👋
 
 📍 Karachi, Pakistan
 🎓 B.Com graduate, currently studying Aptech ACCP
